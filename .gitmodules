@@ -1,0 +1,3 @@
+[submodule "glucosefolder"]
+	path = glucosefolder
+	url = https://github.com/audemard/glucose/
