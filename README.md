@@ -36,6 +36,8 @@ Vstup lze ukončit pomocí *EOF* či případně pomocí zadání řádku se slo
 
 Výstupem je SATISFIABLE/UNSATISFIABLE, podle řešitelnosti. Pokud je daný vstup řešitelný, pak skript vypíše jedno z možných ohodnocení (jeden z modelů).
 
+Pokud při vstupu skript pustíte s vlajkou -p, nedojde k zavolání SAT solveru a dostanete výpisem pouze CNF formuli.
+
 Skript funguje jen pokud je ve složce v jaké je přístupný řešič **glucose**. Vzhledem k tomu, že tento SAT solver není multiplatformní a lze jej kompilovat pouze na Linux, pak i tento skript funguje pouze na linux. Pro využití na windows by bylo třeba využít pip knihovnu glucose.
 
 Popis vzorových zadání
