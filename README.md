@@ -6,8 +6,8 @@ Popis řešeného problému
 ---
 Set Splitting je rozhodovací problém následujícího znění: <br>
 
-Nechť F označuje třídu podmnožin množiny S. Rozhodněte, zda existuje rozdělení množiny S na dvě podmnožiny S1 S2 tak, že každý prvek třídy F obsahuje prvek z podmnožina S1 i z podmnožiny S2. <br>
-Ekvivalnetně řečeno, žádný prvek třídy F není podmnožinou S1 nebo S2.
+Nechť F označuje třídu podmnožin množiny S. Rozhodněte, zda existuje rozdělení množiny S na dvě podmnožiny S1 S2 tak, že každý prvek třídy F obsahuje prvek z podmnožiny S1 i z podmnožiny S2. <br>
+Ekvivalentně řečeno, žádný prvek třídy F není podmnožinou S1 nebo S2.
 
 Vstupem je tedy třída množin a výstupem případné dělení jejich nadmnožiny.
 
@@ -20,7 +20,7 @@ Prvovýrok p1 je pravdivý právě tehdy, když prvek označený jedničkou pat�
 
 Každá množina vstupní třídy musí mít alespoň jeden prvek v S1 a alespoň jeden prvek v S2. Tedy alespoň jeden z prvovýroků (které odpovídají prvkům, jež daná množina zahrnuje) musí být pravdivý a alespoň jeden musí být nepravdivý.
 
-Vstupní množina tedy odpovídá dvěma **klauzulím**. Jedna obsahuje prvovýroky odpovídajícím prvkům této množiny. Druhá pak obsahuje negace prvovýroků odpovídající prvkům dané množiny.
+Vstupní množina tedy odpovídá dvěma **klauzulím**. Jedna obsahuje prvovýroky odpovídající prvkům této množiny. Druhá pak obsahuje negace prvovýroků odpovídající prvkům dané množiny.
 
 Tyto klauzule musí platit všechny aby byl problém splnitelný. Přímočaře tedy dostáváme CNF jako konjunkci klauzulí tvořených literály.
 
@@ -30,7 +30,7 @@ Alternativní kódování úlohy jsem neuvažoval, toto je přímočaré a nedá
 
 Uživatelská dokumentace
 ---
-SAT solver tohoto projektu přijímá na *standartním vstupu* (tedy jak konzolí, tak případně pomocí pipe ze souboru) řádky odpovídající vstupním množinám. Jako přípustné prvky množin bere **přirozená čísla**.
+SAT solver tohoto projektu přijímá na *standardním vstupu* (tedy jak konzolí, tak případně pomocí pipe ze souboru) řádky odpovídající vstupním množinám. Jako přípustné prvky množin bere **přirozená čísla**.
 
 Vstup lze ukončit pomocí *EOF* či případně pomocí zadání řádku se slovem **fine** (pro pohodlnost zadávání přímo z konzole).
 
@@ -45,7 +45,7 @@ Popis vzorových zadání
 Projekt obsahuje 3 vzorová zadání.
 * easy_possible.txt - obsahuje jednoduchou, člověkem ověřitelnou instanci Set Splitting problému, která je řešitelná.
 * easy_impossible.txt - obsahuje jednoduchou, člověkem ověřitelnou instanci Set Splitting problému, která není řešitelná
-* generated_set.txt - Instance problému, popisující zadání, kdy má množina S 3000 prvků, počet vstupních množin je 16500. Daný vstup je řešitelný a vyhodnocování trvá přibližně 30s na standartních procesorech dnešních laptopů.
+* generated_set.txt - Instance problému, popisující zadání, kdy má množina S 3000 prvků, počet vstupních množin je 16500. Daný vstup je řešitelný a vyhodnocování trvá přibližně 30s na standardních procesorech dnešních laptopů.
 
 Popis experimentů
 ---
