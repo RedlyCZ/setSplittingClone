@@ -1,0 +1,16 @@
+rm -f glucose preprocessed.cnf.gz
+	cd glucosefolder/simp && make clean.PHONY: all build test clean
+
+all: build
+
+build:
+	cd glucosefolder/simp && make r
+	cp glucosefolder/simp/glucose_release ./glucose
+
+test: build
+	python3 test_builder.py
+	python3 test_e2e.py
+
+clean:
+	rm glucose
+	rm preprocessed.cnf.gz
